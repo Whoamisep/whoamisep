@@ -32,6 +32,9 @@
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Samba](https://img.shields.io/badge/Samba-CC0000?style=for-the-badge&logo=samba&logoColor=white)
 ![AdGuard](https://img.shields.io/badge/AdGuard_Home-68BC71?style=for-the-badge&logo=adguard&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Cockpit](https://img.shields.io/badge/Cockpit-0066CC?style=for-the-badge)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 **Linguagens e versionamento**
@@ -45,7 +48,7 @@
 
 | Projeto | Descrição |
 |---|---|
-| [**posinas**](https://github.com/Whoamisep/posinas) | Servidor self-hosted em Arch Linux com Docker Compose, Nginx, AdGuard Home, Samba e backup automatizado em Bash |
+| [**posinas**](https://github.com/Whoamisep/posinas) | Servidor self-hosted em Arch Linux com 9 containers (Docker Compose), Nginx, AdGuard Home, Samba, Tailscale e backup automatizado em Bash, rodando em hardware modesto |
 | [**brute-force-medusa-kali**](https://github.com/Whoamisep/brute-force-medusa-kali) | Estudo de ataques de força bruta com Medusa no Kali Linux, em laboratório controlado (bootcamp Santander) |
 | [**malware-sim**](https://github.com/Whoamisep/malware-sim) | Simulação em Python para fins educacionais, para entender comportamentos de malware e como detectá-los |
 | [**guardai-appsec-agent**](https://github.com/Whoamisep/guardai-appsec-agent) | Agente de IA especializado em análise de vulnerabilidades: identifica a falha, mapeia no MITRE ATT&CK, classifica o risco e propõe a correção. Desafio final do Bootcamp Santander + DIO |
