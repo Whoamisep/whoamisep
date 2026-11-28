@@ -48,7 +48,7 @@
 | [**posinas**](https://github.com/Whoamisep/posinas) | Servidor self-hosted em Arch Linux com Docker Compose, Nginx, AdGuard Home, Samba e backup automatizado em Bash |
 | [**brute-force-medusa-kali**](https://github.com/Whoamisep/brute-force-medusa-kali) | Estudo de ataques de força bruta com Medusa no Kali Linux, em laboratório controlado (bootcamp Santander) |
 | [**malware-sim**](https://github.com/Whoamisep/malware-sim) | Simulação em Python para fins educacionais, para entender comportamentos de malware e como detectá-los |
-| [**dio-agent_wesley-main**](https://github.com/Whoamisep/dio-agent_wesley-main) | Projeto em Python desenvolvido durante bootcamp da DIO |
+| [**guardai-appsec-agent**](https://github.com/Whoamisep/guardai-appsec-agent) | Agente de IA especializado em análise de vulnerabilidades: identifica a falha, mapeia no MITRE ATT&CK, classifica o risco e propõe a correção. Desafio final do Bootcamp Santander + DIO |
 
 > ⚠️ Os projetos de segurança têm **fins exclusivamente educacionais** e foram executados em ambientes de laboratório próprios.
 
@@ -65,7 +65,7 @@
 
 ## 💼 Experiência profissional
 
-**Técnico de Suporte N1/N2: ambiente hospitalar (alta disponibilidade e missão crítica)**
+**Técnico de Suporte N1/N2: ambiente hospitalar (alta disponibilidade e missão crítica)**<br>
 *Braga IT · atual*
 
 - Atendimento de incidentes e requisições via chamados, cumprindo SLAs operacionais
@@ -74,7 +74,7 @@
 - Configuração de rede local em estações e periféricos (IP estático/DHCP e conectividade)
 - Manutenção preventiva e corretiva de hardware, impressoras e ativos de bancada
 
-**Técnico de Suporte I: ambiente educacional**
+**Técnico de Suporte I: ambiente educacional**<br>
 *Elaborata Informática · mai. 2026 – set. 2026*
 
 - Suporte presencial e remoto (N1/N2) a alunos, instrutores e colaboradores, incluindo turmas online via Microsoft Teams
@@ -82,6 +82,14 @@
 - Administração de VMs Linux (**Debian**) em ambiente **Proxmox**
 - Implantação do **OCS Inventory**, com inventário automatizado de **143 estações** em setores administrativos e laboratórios
 - Gerenciamento de arquivos e permissões em servidores locais
+
+**Fundador e Técnico de TI: manutenção e consultoria em hardware**<br>
+*QuantumFix · Autônomo (atividade paralela) · jan. 2026 – atual*
+
+- Diagnóstico e reparo avançado de notebooks e desktops: integridade de componentes, gestão térmica e upgrades de performance
+- Emissão de **laudos técnicos** detalhados em todos os atendimentos (diagnóstico, procedimentos e validação funcional)
+- Reparo de smartphones e consultoria sobre viabilidade de reparos e melhor custo-benefício em atualizações
+- Organização da bancada técnica e catalogação de peças e insumos
 
 > Mais detalhes no meu [LinkedIn](https://www.linkedin.com/in/wesley-ketes/).
 
