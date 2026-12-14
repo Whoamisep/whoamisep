@@ -1,8 +1,10 @@
 <h1 align="center">Olá, eu sou o Wesley 👋</h1>
 
 <p align="center">
-  <b>Técnico de Suporte N1/N2</b> em ambiente hospitalar, estudando para evoluir em<br>
-  <b>Redes</b>, <b>Segurança Defensiva (SOC / Blue Team)</b> e <b>Infraestrutura / Linux / DevOps</b>.<br>
+  <b>Técnico de Suporte de TI N1/N2</b> em ambiente hospitalar, <b>SysAdmin em formação</b><br>
+  Estudando <b>Infraestrutura, Redes e Linux</b>, com foco em <b>NOC e monitoramento</b>.<br>
+  Segurança defensiva como interesse complementar.<br>
+  Graduando em Análise e Desenvolvimento de Sistemas (ADS).<br>
   Aprendendo na prática: construindo laboratórios, automatizando tarefas e documentando tudo no caminho.
 </p>
 
@@ -23,7 +25,15 @@
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 
-**Laboratório (Linux, infraestrutura e identidade)**
+**Redes (laboratório)**
+
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![VLAN](https://img.shields.io/badge/VLAN_·_Trunking-555555?style=for-the-badge)
+![OSPF](https://img.shields.io/badge/OSPF-555555?style=for-the-badge)
+![HSRP](https://img.shields.io/badge/HSRP_·_LACP-555555?style=for-the-badge)
+![DHCP DNS NTP](https://img.shields.io/badge/DHCP_·_DNS_·_NTP_·_Syslog-555555?style=for-the-badge)
+
+**Linux e infraestrutura (laboratório)**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
@@ -49,33 +59,51 @@
 | Projeto | Descrição |
 |---|---|
 | [**posinas**](https://github.com/Whoamisep/posinas) | Servidor self-hosted em Arch Linux com 9 containers (Docker Compose), Nginx, AdGuard Home, Samba, Tailscale e backup automatizado em Bash, rodando em hardware modesto |
+| [**cisco-packet-tracer-labs**](https://github.com/Whoamisep/cisco-packet-tracer-labs) | 4 laboratórios de redes documentados com topologia, configurações e evidências da CLI: VLANs e Router-on-a-Stick, OSPF com ACL e NAT, alta disponibilidade (LACP, Rapid-PVST, HSRP, Port Security) e infraestrutura multi-switch com DHCP Relay, SSHv2, DNS, NTP e Syslog |
 | [**brute-force-medusa-kali**](https://github.com/Whoamisep/brute-force-medusa-kali) | Estudo de ataques de força bruta com Medusa no Kali Linux, em laboratório controlado (bootcamp Santander) |
 | [**malware-sim**](https://github.com/Whoamisep/malware-sim) | Simulação em Python para fins educacionais, para entender comportamentos de malware e como detectá-los |
-| [**guardai-appsec-agent**](https://github.com/Whoamisep/guardai-appsec-agent) | Agente de IA especializado em análise de vulnerabilidades: identifica a falha, mapeia no MITRE ATT&CK, classifica o risco e propõe a correção. Desafio final do Bootcamp Santander + DIO |
+| [**guardai-appsec-agent**](https://github.com/Whoamisep/guardai-appsec-agent) | Especialização do DIO Agent como analista de AppSec: identifica a falha, mapeia no MITRE ATT&CK, classifica o risco e propõe a correção. Desafio final do Bootcamp Santander + DIO |
 
 > ⚠️ Os projetos de segurança têm **fins exclusivamente educacionais** e foram executados em ambientes de laboratório próprios.
 
 ## 🎯 Foco atual
 
-- 🌐 **Arquitetura de Redes**: modelo OSI/TCP-IP, endereçamento, roteamento, DNS e segmentação
+- 🌐 **Arquitetura de Redes**: VLANs, roteamento, OSPF, alta disponibilidade e serviços de rede (laboratórios no Cisco Packet Tracer)
+- 🐧 **SysAdmin / Infraestrutura**: administração Linux, Shell Scripting, serviços e automação
+- 📡 **NOC**: gestão de incidentes, SLAs e monitoramento, que já é parte do meu dia a dia no suporte
 - 🧪 Colocar em prática o que aprendo nos meus laboratórios (Docker, Linux, Samba, Active Directory)
 
 ## 🧭 Próximos passos
 
-- 🛡️ **SOC / Blue Team**: análise de logs, SIEM, MITRE ATT&CK
-- 🐧 **Infraestrutura / DevOps**: administração Linux avançada, Docker, automação com Bash e Python
-- 🏆 Laboratórios práticos (TryHackMe, Hack The Box, CTFs)
+- 🎓 Preparação para a certificação **CompTIA Network+** (ou equivalente, como o CCNA)
+- 🌐 Novos laboratórios de redes no Packet Tracer: segurança de Camada 2, IPv6 e monitoramento com SNMP
+- 📡 Monitoramento de rede e servidores (SNMP, Zabbix, Grafana), começando pelo próprio PosiNAS
+- 🐧 Linux e automação com Bash e Python, com **LPIC-1** como meta complementar
+
+## 🏅 Certificações
+
+- **Linux Essentials**: LINUXtips (out. 2026)
+- **Santander: Cibersegurança do Zero à Prática**: DIO (nov. 2026)
+- **Fundamentos do Suporte Técnico**: Google (set. 2021)
 
 ## 💼 Experiência profissional
 
-**Técnico de Suporte N1/N2: ambiente hospitalar (alta disponibilidade e missão crítica)**<br>
-*Braga IT · atual*
+**Técnico de Suporte Júnior: ambiente hospitalar (alta disponibilidade e missão crítica)**<br>
+*Braga IT · set. 2026 – atual*
 
 - Atendimento de incidentes e requisições via chamados, cumprindo SLAs operacionais
 - Suporte a usuários e estações de trabalho em setores críticos
 - Mapeamento e documentação técnica da infraestrutura física/lógica e de procedimentos
 - Configuração de rede local em estações e periféricos (IP estático/DHCP e conectividade)
 - Manutenção preventiva e corretiva de hardware, impressoras e ativos de bancada
+
+**Fundador e Técnico de TI: manutenção e consultoria em hardware**<br>
+*QuantumFix · Autônomo (atividade paralela) · jan. 2026 – atual*
+
+- Diagnóstico e reparo avançado de notebooks e desktops: integridade de componentes, gestão térmica e upgrades de performance
+- Emissão de **laudos técnicos** detalhados em todos os atendimentos (diagnóstico, procedimentos e validação funcional)
+- Reparo de smartphones e consultoria sobre viabilidade de reparos e melhor custo-benefício em atualizações
+- Organização da bancada técnica e catalogação de peças e insumos
 
 **Técnico de Suporte I: ambiente educacional**<br>
 *Elaborata Informática · mai. 2026 – set. 2026*
@@ -86,19 +114,11 @@
 - Implantação do **OCS Inventory**, com inventário automatizado de **143 estações** em setores administrativos e laboratórios
 - Gerenciamento de arquivos e permissões em servidores locais
 
-**Fundador e Técnico de TI: manutenção e consultoria em hardware**<br>
-*QuantumFix · Autônomo (atividade paralela) · jan. 2026 – atual*
-
-- Diagnóstico e reparo avançado de notebooks e desktops: integridade de componentes, gestão térmica e upgrades de performance
-- Emissão de **laudos técnicos** detalhados em todos os atendimentos (diagnóstico, procedimentos e validação funcional)
-- Reparo de smartphones e consultoria sobre viabilidade de reparos e melhor custo-benefício em atualizações
-- Organização da bancada técnica e catalogação de peças e insumos
-
-> Mais detalhes no meu [LinkedIn](https://www.linkedin.com/in/wesley-ketes/).
+> Histórico completo no meu [LinkedIn](https://www.linkedin.com/in/wesley-ketes/).
 
 ## 🌱 Objetivo
 
-Ganhar conhecimento de forma consistente: fortalecer a base em redes, expandir para Linux e segurança defensiva e registrar a evolução aqui no GitHub.
+Ganhar conhecimento de forma consistente: fortalecer a base em redes, evoluir como SysAdmin e em NOC, e registrar a evolução aqui no GitHub.
 
 ## 📫 Vamos conversar?
 
